@@ -1,0 +1,2 @@
+# Cursorskills
+Cursor Skills
