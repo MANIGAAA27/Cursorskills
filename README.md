@@ -35,7 +35,7 @@ git clone <your-repo-url> my-project && cd my-project
 
 **Option A — Toolkit inside your repo**
 
-- Keep the `cursor-toolkit/` folder in your repo (as in this Cortex repo).
+- Keep the `cursor-toolkit/` folder in your repo .
 - Others clone your repo and run `./cursor-toolkit/install.sh` to apply the toolkit to their clone.
 - They can also copy the `cursor-toolkit/` folder into a different repo and run `install.sh` there.
 
