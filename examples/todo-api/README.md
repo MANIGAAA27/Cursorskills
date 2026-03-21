@@ -8,3 +8,5 @@ Use these files to judge whether the **PROJECT_MEMORY** + **task plan** pattern 
 |------|---------|
 | [EXAMPLE_TASK_PLAN.md](EXAMPLE_TASK_PLAN.md) | Phased plan with role assignments (EA / build-orchestration style) |
 | [EXAMPLE_PROJECT_MEMORY.md](EXAMPLE_PROJECT_MEMORY.md) | Filled memory sections after planning and partial execution |
+| [EXAMPLE_PM_OUTPUT.md](EXAMPLE_PM_OUTPUT.md) | Product Manager: problem/outcome, **AC table**, out of scope (task T1) |
+| [EXAMPLE_TEST_CASES.md](EXAMPLE_TEST_CASES.md) | Tester: **test cases table** + **coverage map** to AC# (task T6) |

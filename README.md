@@ -104,8 +104,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-Released under the [MIT License](LICENSE). Replace `[YOUR NAME]` with the copyright holder before publishing. A short credit or link back when redistributing is appreciated but not required beyond the license terms.
+Released under the [MIT License](LICENSE) (copyright Mani G). A short credit or link back when redistributing is appreciated but not required beyond the license terms.
 
 ## Repo discovery (GitHub)
 
-If you host this on GitHub, add **topics** under repository **Settings** (e.g. `cursor`, `ai-agents`, `developer-tools`, `llm`, `productivity`) so others can find it — topics are not stored in git.
+This repository uses topics **`cursor`**, **`ai-agents`**, **`developer-tools`**, **`llm`**, **`productivity`** for search on GitHub. If you **fork** or mirror, add the same (or your own) under **Settings → General → Topics** — topics are not stored in git.
