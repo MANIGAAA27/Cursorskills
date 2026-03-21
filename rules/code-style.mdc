@@ -1,0 +1,42 @@
+---
+description: Project code style — fill in placeholders for your stack (template)
+alwaysApply: false
+globs:
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.py"
+---
+
+# Project code style (template)
+
+**Fill this in for your project.** Replace bracketed placeholders below and adjust **globs** in the YAML frontmatter to match your repo.
+
+## Language(s)
+
+- Primary: `[e.g. TypeScript, Python]`
+
+## Framework / runtime
+
+- `[e.g. Next.js 14, FastAPI]`
+
+## Linting / formatting
+
+- Linter: `[e.g. ESLint, Ruff]`
+- Formatter: `[e.g. Prettier, Black]`
+- Run before considering work done: `[e.g. npm run lint, ruff check .]`
+
+## Tests
+
+- Framework: `[e.g. Vitest, pytest]`
+- Conventions: `[e.g. colocate *.test.ts, tests/ for integration]`
+
+## File and naming
+
+- Components: `[e.g. PascalCase.tsx]`
+- Modules: `[e.g. snake_case.py, kebab-case dirs]`
+- Avoid: `[project-specific anti-patterns]`
+
+## Agent behavior
+
+- Follow the above when creating or editing files that match the globs.
+- If something is unclear, add a short note under **Open Questions** in [docs/PROJECT_MEMORY.md](docs/PROJECT_MEMORY.md) instead of inventing a new convention.

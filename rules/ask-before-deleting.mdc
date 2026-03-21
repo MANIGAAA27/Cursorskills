@@ -1,0 +1,15 @@
+---
+description: Require user confirmation before destructive deletes of files, data, or configuration
+alwaysApply: true
+---
+
+# Ask before deleting
+
+Before **deleting** any **file**, **database record**, or **configuration** (including keys, routes, or infra definitions):
+
+1. **Stop** and do not perform the delete in the same turn without confirmation.
+2. **List** exactly what will be removed (paths, record identifiers, or config keys).
+3. **State why** it is proposed (e.g. unused, replaced, security).
+4. **Wait for explicit user confirmation** before proceeding.
+
+If the user has already clearly approved that specific deletion in the same request, you may proceed once you restate what will be deleted.

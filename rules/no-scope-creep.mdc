@@ -1,0 +1,10 @@
+---
+description: Keep implementation aligned with the agreed task plan; defer new ideas to Open Questions
+alwaysApply: true
+---
+
+# No scope creep
+
+- **Do not implement** anything that is **not listed** in the **current task plan** in [docs/PROJECT_MEMORY.md](docs/PROJECT_MEMORY.md) (typically under **Current Focus**).
+- If a **new idea, requirement, or refactor** surfaces mid-task, **add it to Open Questions** (or ask the user to reprioritize). **Do not implement it in the current session** unless the user explicitly expands the plan first.
+- If the work truly cannot proceed without a small dependency fix, note it in **Handoff Notes** and keep the change **minimal and directly tied** to the current task id.
