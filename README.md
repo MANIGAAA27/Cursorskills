@@ -108,4 +108,4 @@ Released under the [MIT License](LICENSE) (copyright Mani G). A short credit or 
 
 ## Repo discovery (GitHub)
 
-This repository uses topics **`cursor`**, **`ai-agents`**, **`developer-tools`**, **`llm`**, **`productivity`** for search on GitHub. If you **fork** or mirror, add the same (or your own) under **Settings → General → Topics** — topics are not stored in git.
+This repository uses topics **`cursor`**, **`ai-agents`**, **`developer-tools`**, **`llm`**, **`cursor-ai`**, **`cursor-rules`** for search on GitHub. If you **fork** or mirror, add the same (or your own) under **Settings → General → Topics** — topics are not stored in git.
